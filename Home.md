@@ -2,9 +2,9 @@ Welcome to the EasySpeak wiki!
 ---
 um projeto de:
 
--->
+--> Joao victor Pacheco ferreira 10390689
 
---> Matheus Oliveira Bitencourt Dos Santos - 32170157 - 10390698
+--> Matheus Oliveira Bitencourt Dos Santos 10390698
 
 -->
 
