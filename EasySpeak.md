@@ -1,6 +1,4 @@
-Welcome to the EasySpeak wiki!
----
-um projeto de:
+Um projeto de:
 
 --> Joao victor Pacheco ferreira 10390689
 
