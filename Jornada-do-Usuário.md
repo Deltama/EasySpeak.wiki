@@ -5,3 +5,5 @@
 | Prof.ª Maria | *Ana*: Oferece apoio e incentivo. <br> *Pais*: orientação | Conversa com os pais da Ana sobre suas dificuldades de fala e indica o Easy Speak| Professora atenta e dedicada, que observa as dificuldades de Ana e busca soluções para ajudá-la. |
 | Pais da Ana | *Ana*: Oferecem apoio, incentivo e um ambiente acolhedor. <br> *Professora Maria*: Recebem orientação e participam do processo de superação. <br> *Fonoaudiólogo*: Recebem orientação sobre o tratamento e oferecem suporte. | Deciem ouvir a indicação dada pela professora. Vão atrás do Easy Speak / pagam por ele. Fazem acompanhamento do progresso dentro do aplicativo. | Pais preocupados com a dificuldade de Ana na fala e que desejam ajudá-la. |
 | Dra. Neusa | *Ana*: Realiza avaliação, define tratamento e acompanha o progresso. <br> *Pais*: Orienta sobre o tratamento e oferece suporte. | Avalia Ana e diagnostica a gagueira. Define um plano de tratamento individualizado. Orienta Ana e seus pais sobre o tratamento. Acompanha o progresso de Ana e ajusta o tratamento conforme necessário. | Profissional especializado no tratamento da gagueira. |
+
+para quem? oque? e porquê?
