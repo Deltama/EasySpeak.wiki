@@ -8,7 +8,7 @@ Ter um software de fonoaudiologia completo e acessível para auxiliar no tratame
    - Acesso para 3 usuários (pais e criança).
 3. **Conteúdo Personalizado:** 
    - Planos de tratamento Individualizado para cada usuário.
-   - Criado por fonoaudiólogo experiente e que sabe do caso.
+   - Criado por fonoaudiólogo experiente e que sabe do caso de gagueira.
 4. **Sessões de fonoaudiologia Online:**
    - Ferramentas para realizar exercícios e atividades de relaxamento facial (dependente do caso).
    - Sem a necessidade de locomoção ao consultório do Fonoaudiólogo.
