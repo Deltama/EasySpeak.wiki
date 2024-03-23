@@ -35,4 +35,4 @@ Aqui estão os eventos que podem ocorrer dentro do aplicativo, organizados por t
 | Visualizar Agenda    | O terapeuta verifica sua disponibilidade para videochamadas.|
 | Realizar Videochamada| O terapeuta participa de uma videochamada com uma criança.  |
 
-![image](https://github.com/Deltama/EasySpeak/assets/84109985/c26781fe-6793-43bc-82fc-15f26a315f14)
+![image](https://github.com/Deltama/EasySpeak/assets/84109985/3f2b5795-0d1e-457e-abc6-912164ccfb8c)
