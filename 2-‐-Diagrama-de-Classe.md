@@ -11,12 +11,4 @@
 
 <br />
 
-
-<p align="center">
-  <img src="https://github.com/Deltama/EasySpeak/assets/150071796/e2708a93-a9f4-45fb-aaa5-80f9817502a6" alt="image" width="100%">
-</p>
-
-<p align="center">
-  <img src="https://github.com/Deltama/EasySpeak/assets/150071796/3cb894bf-ba9e-4b65-9676-683a9b17d4c0" alt="image" width="100%">
-</p>
-
+![image](https://github.com/Deltama/EasySpeak/assets/84109985/8aa2f87a-1f5d-469c-8949-4fec09874553)
