@@ -5,5 +5,5 @@
 <br />
 
 <p align="center">
-  ![image](https://github.com/Deltama/EasySpeak/assets/78767338/7aaf721a-efa2-4423-9fd9-75efa0bd09fc)
+  [image](https://github.com/Deltama/EasySpeak/assets/78767338/7aaf721a-efa2-4423-9fd9-75efa0bd09fc)
 </p>
