@@ -11,4 +11,4 @@
 
 <br />
 
-![image](https://github.com/Deltama/EasySpeak/assets/84109985/8aa2f87a-1f5d-469c-8949-4fec09874553)
+![image](https://github.com/Deltama/EasySpeak/assets/84109985/cc8810e4-3f04-4d13-88ce-b982d50c25b0)
