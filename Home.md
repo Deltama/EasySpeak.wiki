@@ -9,7 +9,7 @@
 
 [![Assista ao Vídeo de Apresentação do Projeto](https://img.youtube.com/vi/ef5QRFN2uIU/0.jpg)](https://youtu.be/ef5QRFN2uIU)
 
-📖 [Veja a Jornada do Usuário](https://github.com/Deltama/EasySpeak/wiki/Jornada-do-Usuário)
+📖 [0 - Veja a Jornada do Usuário](https://github.com/Deltama/EasySpeak/wiki/Jornada-do-Usuário)
 
 📖 [1 ‐ Diagrama de Casos de Uso](https://github.com/Deltama/EasySpeak/wiki/1-‐-Diagrama-de-Casos-de-Uso)
 
