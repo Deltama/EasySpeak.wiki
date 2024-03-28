@@ -27,5 +27,5 @@
 
 📖 [4 ‐ Diagrama de Pacotes](https://github.com/Deltama/EasySpeak/wiki/4-‐-Diagrama-de-Pacotes)
 
-📖 [Backlog](https://github.com/Deltama/EasySpeak/wiki/Backlog)
+📖 [Backlog](https://github.com/Deltama/EasySpeak/wiki/Backlog-do-Projeto-Easy-Speak)
 
