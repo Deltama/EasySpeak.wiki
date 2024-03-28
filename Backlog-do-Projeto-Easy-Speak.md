@@ -1,5 +1,3 @@
-# Backlog do Projeto Easy Speak
-
 ### Ação: Participar das atividades do jogo educativo.
 #### Descrição:
 Ana precisa ser capaz de participar de atividades interativas dentro do aplicativo Easy Speak, incluindo exercícios de fala e leitura em voz alta.
