@@ -37,35 +37,48 @@ Criar tela para criação de novas atividades de sopro com campos para título, 
  * Integrar a interface de criação de atividades com a camada de apresentação.
 
 2.1.2 Tarefa: Implementar lógica de criação e armazenamento de atividades (Duração: 2 dias)
+
  * Validar as informações inseridas pelos fonoaudiólogos durante a criação das atividades.
  * Armazenar as atividades de sopro no banco de dados, incluindo título, descrição, dificuldade, tipo, instruções e imagens/vídeos.
  * Integrar a lógica de criação e armazenamento de atividades com a camada de negócios e dados.
 
 2.1.3 Tarefa: Permitir a visualização e edição de atividades (Duração: 2 dias)
+
  * Implementar tela para visualização de todas as atividades de sopro criadas pelo fonoaudiólogo.
  * Permitir que os fonoaudiólogos editem as informações das atividades (título, descrição, dificuldade, tipo, instruções e imagens/vídeos).
  * Integrar a funcionalidade de visualização e edição de atividades com a camada de apresentação, negócios e dados.
+
 3. Realização de Exercícios de Sopro e Feedback:
+
 3.1 Realizar exercícios de sopro e receber feedback (User Point: 10):
+
 3.1.1 Tarefa: Desenvolver interface para seleção de atividades e exercícios (Duração: 2 dias)
-Criar tela para que as crianças selecionem as atividades de sopro que desejam realizar.
-Exibir instruções claras e concisas para cada exercício de sopro.
-Integrar a interface de seleção de atividades e exercícios com a camada de apresentação.
+
+ * Criar tela para que as crianças selecionem as atividades de sopro que desejam realizar.
+ * Exibir instruções claras e concisas para cada exercício de sopro.
+ * Integrar a interface de seleção de atividades e exercícios com a camada de apresentação.
+
 3.1.2 Tarefa: Implementar lógica de seleção e execução de atividades (Duração: 2 dias)
-Permitir que as crianças iniciem, finalizem e registrem o desempenho em sessões de treino.
-Carregar as instruções e imagens/vídeos da atividade selecionada para a tela de treino.
-Integrar a lógica de seleção e execução de atividades com a camada de negócios e dados.
+
+ * Permitir que as crianças iniciem, finalizem e registrem o desempenho em sessões de treino.
+ * Carregar as instruções e imagens/vídeos da atividade selecionada para a tela de treino.
+ * Integrar a lógica de seleção e execução de atividades com a camada de negócios e dados.
+
 3.1.3 Tarefa: Fornecer feedback em tempo real durante os exercícios (Duração: 3 dias)
-Implementar sistema de monitoramento do desempenho das crianças durante os exercícios de sopro.
-Fornecer feedback em tempo real para as crianças sobre sua respiração, ritmo e postura.
-Integrar o sistema de feedback com a camada de apresentação e negócios.
+
+ * Implementar sistema de monitoramento do desempenho das crianças durante os exercícios de sopro.
+ * Fornecer feedback em tempo real para as crianças sobre sua respiração, ritmo e postura.
+ * Integrar o sistema de feedback com a camada de apresentação e negócios.
+
 4. Visualização do Progresso nos Exercícios de Sopro:
 
 4.1 Visualizar o progresso nos exercícios de sopro (User Point: 7):
+
 4.1.1 Tarefa: Desenvolver interface para visualização de progresso (Duração: 2 dias)
-Criar tela para que as crianças e fonoaudiólogos visualizem o progresso nos exercícios de sopro.
-Exibir gráficos e relatórios com informações sobre a frequência, duração e desempenho das atividades realizadas.
-Integrar a interface de visualização de progresso com a camada de apresentação.
+
+ * Criar tela para que as crianças e fonoaudiólogos visualizem o progresso nos exercícios de sopro.
+ * Exibir gráficos e relatórios com informações sobre a frequência, duração e desempenho das atividades realizadas.
+ * Integrar a interface de visualização de progresso com a camada de apresentação.
 4.1.2 Tarefa: Implementar lógica de cálculo e armazenamento do progresso (Duração: 2 dias)
 Registrar o desempenho das crianças em cada exercício de sopro.
 Calcular indicadores de progresso (frequência, duração, desempenho) com base nos dados registrados.
