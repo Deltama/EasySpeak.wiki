@@ -4,7 +4,7 @@ Objetivo: Desenvolver o núcleo do aplicativo e validar o conceito com usuários
 
 Histórias de Usuário Prioritárias:
 
-* 1. Gerenciamento de Usuários:
+1. Gerenciamento de Usuários:
 1.1 Criar perfil e acessar o aplicativo (User Point: 5):
 1.1.1 Tarefa: Desenvolver interface de login e cadastro de usuários (Duração: 3 dias)
 Implementar tela de login com campos para email e senha.
