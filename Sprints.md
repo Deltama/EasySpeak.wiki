@@ -1,5 +1,6 @@
 Easy Speak - Sprint 1 (2 semanas)
-___
+---
+
 Objetivo: Desenvolver o núcleo do aplicativo e validar o conceito com usuários.
 
 Histórias de Usuário Prioritárias:
@@ -110,8 +111,12 @@ Observações:
 O tempo estimado para cada tarefa é uma estimativa inicial e pode variar de acordo com a complexidade da tarefa e a experiência da equipe de desenvolvimento.
 É importante que a equipe de desenvolvimento se reúna regularmente para acompanhar o progresso das tarefas e identificar possíveis problemas.
 No final da Sprint 1, a equipe de desenvolvimento deve avaliar os resultados e definir as prioridades para a próxima Sprint.
+
 Easy Speak - Sprint 2 (2 semanas)
+---
+
 Objetivo: Refinar o aplicativo baseado no feedback da Sprint 1 e incluir funcionalidades para familiares.
+
 
 Histórias de Usuário Prioritárias:
 
