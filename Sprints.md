@@ -4,7 +4,6 @@ Easy Speak - Sprint 1 (2 semanas)
 Objetivo: Desenvolver o núcleo do aplicativo e validar o conceito com usuários.
 
 Histórias de Usuário Prioritárias:
-
 1. Gerenciamento de Usuários:
 
 1.1 Criar perfil e acessar o aplicativo (User Point: 5):
