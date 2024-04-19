@@ -4,6 +4,7 @@ Easy Speak - Sprint 1 (2 semanas)
 Objetivo: Desenvolver o núcleo do aplicativo e validar o conceito com usuários.
 
 Histórias de Usuário Prioritárias:
+
 1. Gerenciamento de Usuários:
 
 1.1 Criar perfil e acessar o aplicativo (User Point: 5):
@@ -24,20 +25,26 @@ Histórias de Usuário Prioritárias:
  * Permitir que os usuários editem suas informações de perfil (nome, idade, diagnóstico).
  * Implementar funcionalidades para visualizar e gerenciar perfis de usuários (crianças, familiares, fonoaudiólogos) por administradores do sistema.
  * Integrar a funcionalidade de gerenciamento de perfis com a camada de negócios e dados.
+
 2. Criação e Gerenciamento de Atividades de Sopro:
+
 2.1 Criar e gerenciar atividades de sopro (User Point: 8):
+
 2.1.1 Tarefa: Desenvolver interface para criação de atividades (Duração: 2 dias)
 Criar tela para criação de novas atividades de sopro com campos para título, descrição, dificuldade, tipo (sopro labial, diafragmático, nasal) e instruções.
-Permitir que os fonoaudiólogos selecionem imagens ou vídeos para ilustrar as atividades.
-Integrar a interface de criação de atividades com a camada de apresentação.
+
+ * Permitir que os fonoaudiólogos selecionem imagens ou vídeos para ilustrar as atividades.
+ * Integrar a interface de criação de atividades com a camada de apresentação.
+
 2.1.2 Tarefa: Implementar lógica de criação e armazenamento de atividades (Duração: 2 dias)
-Validar as informações inseridas pelos fonoaudiólogos durante a criação das atividades.
-Armazenar as atividades de sopro no banco de dados, incluindo título, descrição, dificuldade, tipo, instruções e imagens/vídeos.
-Integrar a lógica de criação e armazenamento de atividades com a camada de negócios e dados.
+ * Validar as informações inseridas pelos fonoaudiólogos durante a criação das atividades.
+ * Armazenar as atividades de sopro no banco de dados, incluindo título, descrição, dificuldade, tipo, instruções e imagens/vídeos.
+ * Integrar a lógica de criação e armazenamento de atividades com a camada de negócios e dados.
+
 2.1.3 Tarefa: Permitir a visualização e edição de atividades (Duração: 2 dias)
-Implementar tela para visualização de todas as atividades de sopro criadas pelo fonoaudiólogo.
-Permitir que os fonoaudiólogos editem as informações das atividades (título, descrição, dificuldade, tipo, instruções e imagens/vídeos).
-Integrar a funcionalidade de visualização e edição de atividades com a camada de apresentação, negócios e dados.
+ * Implementar tela para visualização de todas as atividades de sopro criadas pelo fonoaudiólogo.
+ * Permitir que os fonoaudiólogos editem as informações das atividades (título, descrição, dificuldade, tipo, instruções e imagens/vídeos).
+ * Integrar a funcionalidade de visualização e edição de atividades com a camada de apresentação, negócios e dados.
 3. Realização de Exercícios de Sopro e Feedback:
 3.1 Realizar exercícios de sopro e receber feedback (User Point: 10):
 3.1.1 Tarefa: Desenvolver interface para seleção de atividades e exercícios (Duração: 2 dias)
