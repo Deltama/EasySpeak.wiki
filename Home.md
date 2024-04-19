@@ -29,3 +29,5 @@
 
 📖 [Backlog](https://github.com/Deltama/EasySpeak/wiki/Backlog-do-Projeto-Easy-Speak)
 
+📖 [Sprints](https://github.com/Deltama/EasySpeak/wiki/Sprints)
+
