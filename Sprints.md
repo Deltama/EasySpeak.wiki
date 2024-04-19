@@ -6,19 +6,25 @@ Objetivo: Desenvolver o núcleo do aplicativo e validar o conceito com usuários
 Histórias de Usuário Prioritárias:
 
 1. Gerenciamento de Usuários:
+
 1.1 Criar perfil e acessar o aplicativo (User Point: 5):
+
 1.1.1 Tarefa: Desenvolver interface de login e cadastro de usuários (Duração: 3 dias)
-Implementar tela de login com campos para email e senha.
-Criar tela de cadastro de novos usuários com campos para nome, idade, diagnóstico e perfil (criança, familiar, fonoaudiólogo).
-Integrar a interface de login e cadastro com a camada de apresentação.
+
+ * Implementar tela de login com campos para email e senha.
+ * Criar tela de cadastro de novos usuários com campos para nome, idade, diagnóstico e perfil (criança, familiar, fonoaudiólogo).
+ * Integrar a interface de login e cadastro com a camada de apresentação.
+
 1.1.2 Tarefa: Implementar autenticação e autorização de acesso (Duração: 2 dias)
-Criar sistema de autenticação para verificar email e senha dos usuários.
-Implementar autorização de acesso para controlar o acesso às funcionalidades do aplicativo de acordo com o perfil do usuário.
-Integrar o sistema de autenticação e autorização com a camada de negócios.
+
+ * Criar sistema de autenticação para verificar email e senha dos usuários.
+ * Implementar autorização de acesso para controlar o acesso às funcionalidades do aplicativo de acordo com o perfil do usuário.
+ * Integrar o sistema de autenticação e autorização com a camada de negócios.
+
 1.1.3 Tarefa: Gerenciar perfis de usuários (Duração: 2 dias)
-Permitir que os usuários editem suas informações de perfil (nome, idade, diagnóstico).
-Implementar funcionalidades para visualizar e gerenciar perfis de usuários (crianças, familiares, fonoaudiólogos) por administradores do sistema.
-Integrar a funcionalidade de gerenciamento de perfis com a camada de negócios e dados.
+ * Permitir que os usuários editem suas informações de perfil (nome, idade, diagnóstico).
+ * Implementar funcionalidades para visualizar e gerenciar perfis de usuários (crianças, familiares, fonoaudiólogos) por administradores do sistema.
+ * Integrar a funcionalidade de gerenciamento de perfis com a camada de negócios e dados.
 2. Criação e Gerenciamento de Atividades de Sopro:
 2.1 Criar e gerenciar atividades de sopro (User Point: 8):
 2.1.1 Tarefa: Desenvolver interface para criação de atividades (Duração: 2 dias)
